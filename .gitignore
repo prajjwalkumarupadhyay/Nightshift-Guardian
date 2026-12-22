@@ -221,3 +221,9 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# NightShift Guardian
+node_modules/
+data/*.db*
+!runs/*.log
+
