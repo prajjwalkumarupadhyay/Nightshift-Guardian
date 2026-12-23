@@ -1,0 +1,17 @@
+{
+  "step": "IDLE",
+  "cycleId": null,
+  "lastCycleStartedAt": null,
+  "signalgridLogOffsetBytes": 12711,
+  "selectedIssue": null,
+  "sonarIssuesSummary": null,
+  "issueTitle": null,
+  "branchName": null,
+  "jobId": null,
+  "prUrl": null,
+  "lastRunSummary": null,
+  "honestNote": null,
+  "testsSummary": null,
+  "sonarGate": null,
+  "lastUpdatedAt": "2026-12-23T04:32:03.753Z"
+}

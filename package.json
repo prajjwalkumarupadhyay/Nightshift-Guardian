@@ -1,0 +1,20 @@
+{
+  "name": "nightshift-guardian-omega",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Omega team agents for NightShift Guardian",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "start:once": "node src/index.js --once",
+    "lint": "node --check src/index.js && node --check src/agents/watcher.js && node --check src/agents/surgeon.js && node --check src/agents/gatekeeper.js",
+    "test": "node --check src/index.js && node --check src/agents/watcher.js && node --check src/agents/surgeon.js && node --check src/agents/gatekeeper.js"
+  },
+  "dependencies": {
+    "@future-agi/omega-core": "^1.9.0",
+    "@future-agi/omega-sdk": "^1.9.0",
+    "@future-agi/omega-memory": "^1.9.0",
+    "dotenv": "^16.4.5"
+  }
+}
