@@ -58,3 +58,7 @@ Every PR below was patched by **Tirion** (`Surgeon`) on an isolated branch and v
 - `05:14:04` — `[Gatekeeper]` **WARN — `SKIPPED` (`AaKg0R1oWz34O0yJC9JN`)**: rolled back branch after `pytest` failed
 - `05:45:40` — `[Gatekeeper]` **PR #4 opened** (fixed flaky Postgres test, `10/10 passed`, `PASSED`)
 - `06:15:40` → `11:16:04` — `[Watcher]` 11 consecutive healthy monitoring cycles (`5/5` pytest passing, 0 new log errors, 0 eligible Sonar issues)
+
+---
+
+> **Visual Dashboard Note:** The live interactive **Streamlit Morning Report UI** (`dashboard.py`, backed by SQLite `data/nightshift.db`) is shown directly in our **Demo Video**, and can also be launched locally with `python -m streamlit run dashboard.py`.
